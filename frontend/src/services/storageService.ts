@@ -7,7 +7,7 @@ export const CURRENT_USER_KEY = 'college_current_user_v1';
 export const API_BASE_URL = (
   import.meta.env.VITE_API_URL ||
   (import.meta.env.PROD
-    ? 'https://college-management-bopp.onrender.com'
+    ? 'https://clg-managment.onrender.com'
     : '')
 ).replace(/\/+$/, '');
 

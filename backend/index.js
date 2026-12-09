@@ -17,9 +17,10 @@ const envOrigins = rawFrontendUrl
   ? rawFrontendUrl.split(',').map((u) => u.trim().replace(/\/+$/, ''))
   : [];
 
-// Include production Vercel frontend URL, configured environment origins, and local dev origins
+// Include production Vercel frontend URLs, configured environment origins, and local dev origins
 const allowedOrigins = Array.from(
   new Set([
+    'https://clg-managment-eosin.vercel.app',
     'https://college-management-beta-virid.vercel.app',
     ...envOrigins,
     'http://localhost:3000',
@@ -30,6 +31,11 @@ const allowedOrigins = Array.from(
     'http://127.0.0.1:5173',
   ].filter(Boolean))
 );
+
+// Allow Vercel preview deployments for this project
+const allowedOriginPatterns = [
+  /^https:\/\/(?:clg-managment|college-management)(?:-[a-z0-9-]+)?\.vercel\.app$/i,
+];
 
 console.log('🌐 [CORS] Allowed Origins:', allowedOrigins);
 
@@ -42,7 +48,9 @@ const corsOptions = {
     }
 
     const cleanOrigin = origin.trim().replace(/\/+$/, '');
-    const isAllowed = allowedOrigins.some((allowed) => allowed.replace(/\/+$/, '') === cleanOrigin);
+    const isAllowed =
+      allowedOrigins.some((allowed) => allowed.replace(/\/+$/, '') === cleanOrigin) ||
+      allowedOriginPatterns.some((pattern) => pattern.test(cleanOrigin));
 
     if (isAllowed) {
       return callback(null, true);
