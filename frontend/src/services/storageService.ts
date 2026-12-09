@@ -8,7 +8,7 @@ export const API_BASE_URL = (
   import.meta.env.VITE_API_URL ||
   (import.meta.env.PROD
     ? 'https://college-management-bopp.onrender.com'
-    : 'https://college-management-bopp.onrender.com')
+    : '')
 ).replace(/\/+$/, '');
 
 export const ADMIN_CREDENTIALS = {

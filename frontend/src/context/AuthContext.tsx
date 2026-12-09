@@ -9,12 +9,12 @@ import {
 // Resolve Backend API URL:
 // 1. Uses VITE_API_URL if configured in environment (e.g. Vercel dashboard)
 // 2. In production builds, falls back to the deployed Render backend URL
-// 3. In local dev, falls back to '' (leveraging Vite dev server proxy to localhost:5000)
+// 3. In local dev, falls back to '' (leveraging Vite dev server proxy to localhost:10000)
 const API_BASE_URL = (
   import.meta.env.VITE_API_URL ||
   (import.meta.env.PROD
     ? 'https://college-management-bopp.onrender.com'
-    : 'https://college-management-bopp.onrender.com')
+    : '')
 ).replace(/\/+$/, '');
 
 interface AuthContextType {
