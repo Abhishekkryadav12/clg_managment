@@ -1,64 +1,55 @@
 # 🎓 College Management System
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/College-Management-blue?style=for-the-badge&logo=googleclassroom](https://img.shields.io/badge/College-Management-blue?style=for-the-badge\&logo=googleclassroom)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Live-success?style=for-the-badge](https://img.shields.io/badge/Status-Live-success?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/License-Educational-orange?style=for-the-badge](https://img.shields.io/badge/License-Educational-orange?style=for-the-badge)" />
-\</p>
+<p align="center">
+  🚀 A Modern Full-Stack College Management System
+</p>
 
-\<p align="center">
-&#x20; A modern full-stack College Management System built to simplify student registration, authentication, and college complaint management.
-\</p>
+<p align="center">
+  👨‍🎓 Student Management • 🔐 Authentication • 📝 Complaint Management
+</p>
 
-\<p align="center">
-&#x20; 🌐 \<a href="[https://clg-managment-eosin.vercel.app](https://clg-managment-eosin.vercel.app)">Live Website\</a> •
-&#x20; ⚙️ \<a href="[https://clg-managment.onrender.com](https://clg-managment.onrender.com)">Backend API\</a> •
-&#x20; 💻 \<a href="[https://github.com/Abhishekkryadav12/clg_managment](https://github.com/Abhishekkryadav12/clg_managment)">GitHub Repository\</a>
-\</p>
+<p align="center">
+  🌐 <a href="https://clg-managment-eosin.vercel.app">Live Website</a> •
+  ⚙️ <a href="https://clg-managment.onrender.com">Backend API</a> •
+  💻 <a href="https://github.com/Abhishekkryadav12/clg_managment">GitHub Repository</a>
+</p>
 
 ---
 
 ## 🚀 Tech Stack
 
 ### 🎨 Frontend
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" />
-\</p>
+- ⚛️ React
+- 📘 TypeScript
+- ⚡ Vite
+- 🎨 CSS
 
 ### ⚙️ Backend
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white](https://img.shields.io/badge/JWT-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)" />
-\</p>
+- 🟢 Node.js
+- 🚂 Express.js
+- 🔑 JWT Authentication
+- 🔗 REST API
 
 ### 🗄️ Database & Deployment
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</p>
+- 🍃 MongoDB Atlas
+- ▲ Vercel
+- ☁️ Render
+- 🐙 GitHub
 
 ---
 
 ## ✨ Features
 
-| Icon  | Feature              | Description                          |
-| ----- | -------------------- | ------------------------------------ |
-| 👨‍🎓 | Student Registration | Register student information         |
-| 🔐    | Authentication       | Secure login and authentication      |
-| 📚    | Student Management   | Manage student information           |
-| 📝    | Complaint Management | Submit and manage college complaints |
-| 🔗    | REST API             | Frontend and backend integration     |
-| ☁️    | Cloud Database       | MongoDB Atlas integration            |
-| 📱    | Responsive UI        | Responsive user interface            |
-| 🛡️   | Security             | Environment-based configuration      |
+| Icon | Feature | Description |
+|---|---|---|
+| 👨‍🎓 | Student Registration | Register student information |
+| 🔐 | Authentication | Secure login and authentication |
+| 📚 | Student Management | Manage student information |
+| 📝 | Complaint Management | Submit and manage college complaints |
+| 🔗 | REST API | Frontend and backend integration |
+| ☁️ | Cloud Database | MongoDB Atlas integration |
+| 📱 | Responsive UI | Responsive user interface |
+| 🛡️ | Security | Environment-based configuration |
 
 ---
 
@@ -101,7 +92,7 @@ cd backend
 npm install
 ```
 
-Create a `.env` file and configure:
+Create a `.env` file:
 
 ```env
 PORT=10000
@@ -125,7 +116,7 @@ cd frontend
 npm install
 ```
 
-Create frontend `.env`:
+Create a frontend `.env` file:
 
 ```env
 VITE_API_URL=http://localhost:10000
@@ -141,11 +132,11 @@ npm run dev
 
 ## 🌍 Live Deployment
 
-| Service      | Platform      | Link                                                    |
-| ------------ | ------------- | ------------------------------------------------------- |
-| 🎨 Frontend  | Vercel        | [Visit Website](https://clg-managment-eosin.vercel.app) |
-| ⚙️ Backend   | Render        | [Backend API](https://clg-managment.onrender.com)       |
-| 🗄️ Database | MongoDB Atlas | Cloud Database                                          |
+| Service | Platform | Link |
+|---|---|---|
+| 🎨 Frontend | Vercel | [Visit Website](https://clg-managment-eosin.vercel.app) |
+| ⚙️ Backend | Render | [Backend API](https://clg-managment.onrender.com) |
+| 🗄️ Database | MongoDB Atlas | Cloud Database |
 
 ---
 
@@ -173,9 +164,10 @@ GET /api/health
 
 ## 👨‍💻 Author
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Developer-Abhishek%20Kumar%20Yadav-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/Developer-Abhishek%20Kumar%20Yadav-blue?style=for-the-badge\&logo=github)" /> \</p>
+**Abhishek Kumar Yadav**
 
-\<p align="center">   \<a href="[https://github.com/Abhishekkryadav12](https://github.com/Abhishekkryadav12)">     \<img src="[https://img.shields.io/badge/GitHub-Abhishekkryadav12-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Abhishekkryadav12-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+- 🐙 GitHub: [@Abhishekkryadav12](https://github.com/Abhishekkryadav12)
+- 💻 Project: [College Management System](https://github.com/Abhishekkryadav12/clg_managment)
 
 ---
 
@@ -183,6 +175,6 @@ GET /api/health
 
 If you like this project, please consider giving it a ⭐ on GitHub!
 
-\<p align="center">
-&#x20; Made with ❤️ by Abhishek Kumar Yadav
-\</p>
+<p align="center">
+  Made with ❤️ by Abhishek Kumar Yadav
+</p>
